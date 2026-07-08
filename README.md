@@ -1,12 +1,16 @@
-# Quiz App
+# Quiz Master
 
-A simple Quiz Application built using HTML, CSS, and JavaScript.
+A responsive quiz application built using HTML, CSS and JavaScript.
+
+## Live Demo
+
+🔗 https://quiz-master-1.netlify.app/
 
 ## Features
 
 - Multiple-choice questions
-- Previous and Next navigation
 - Timer
+- Previous/Next navigation
 - Score calculation
 - Answer review
 - Restart quiz
